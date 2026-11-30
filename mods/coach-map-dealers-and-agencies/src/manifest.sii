@@ -1,0 +1,10 @@
+SiiNunit
+{
+mod_package : .coach_map
+{
+    display_name: "Coach Map: Dealers & Agencies"
+    package_version: "1.0.0"
+    category[]: "ui"
+    description_file: "mod_description.txt"
+}
+}

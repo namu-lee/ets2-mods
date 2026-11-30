@@ -1,0 +1,18 @@
+SiiNunit
+{
+desktop_screen_config : .bus
+{
+	name: bus
+	main_menu_bar_full_categories: "/def/ui_bus_desktop_ind_full.sii"
+	main_menu_bar_preview_categories: "/def/ui_bus_desktop_ind_preview.sii"
+	burger_menu_full_categories: "/def/ui_bus_desktop_burger_menu_ind_full.sii"
+	burger_menu_preview_categories: "/def/ui_bus_desktop_burger_menu_ind_preview.sii"
+	navigation_bar_screens: "/ui/!desc_bus_navigation_bar.sii"
+	desktop_background_screen: "/ui/desktop_bus_background.sii"
+
+	vehicle_mode: bus
+
+	# Keep the stock Coach map filters except for truck dealers (0x20) and recruitment agencies (0x800).
+	disabled_map_flags: 0x03004210
+}
+}
