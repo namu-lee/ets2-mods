@@ -12,6 +12,7 @@ Original contributions are licensed under the GPLv3. See [LICENSE](LICENSE).
 | [Driver-Side HUD](mods/driver-side-hud/) | [Link](https://steamcommunity.com/sharedfiles/filedetails/?id=3845665802) |
 | [HUD Side Swap](mods/hud-side-swap/) | [Link](https://steamcommunity.com/sharedfiles/filedetails/?id=3841187300) |
 | [No Minimap](mods/no-minimap/) | [Link](https://steamcommunity.com/sharedfiles/filedetails/?id=3841426514) |
+| [No Miniamp: 80%](mods/no-minimap-80/) | — |
 
 ## Local builds
 

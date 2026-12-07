@@ -1,0 +1,267 @@
+SiiNunit
+{
+ui_blend_window : _nameless.0652f1121 {
+ blend_x_shift: -1000
+ blend_y_shift: 0
+ window_handler: _nameless.359.5080
+ clip_children: true
+ keep_aspect: center
+ user_string_data: "radio.widget.common"
+ first_direction_focus_id: 0
+ fitting: false
+ my_children: 1
+ my_children[0]: _nameless._.radio
+ coords_l: &00000000
+ coords_r: &43726666
+ coords_t: &424ccccd
+ coords_b: &00000000
+ area_l: 0
+ area_r: &43726666
+ area_t: &424ccccd
+ area_b: 0
+ id: 0
+ layer: 0
+ tab: -1
+ pointer: -1
+ my_parent: null
+}
+
+radio_widget_common_hdl : _nameless.359.5080 {
+ window_link: _nameless.0652f1121
+}
+
+ui::group : _nameless._.radio {
+ fitting: false
+ my_children: 6
+ my_children[0]: _nameless._.cover_img
+ my_children[1]: _nameless._.paused
+ my_children[2]: _nameless._.playing
+ my_children[3]: _nameless.334.41b0
+ my_children[4]: _nameless.14b.3490
+ my_children[5]: _nameless._.favorite.indicator
+ coords_l: &00000000
+ coords_r: &4360cccd
+ coords_t: &424ccccd
+ coords_b: &00000000
+ area_l: 0
+ area_r: &4360cccd
+ area_t: &424ccccd
+ area_b: 0
+ id: 100
+ layer: 0
+ tab: -1
+ pointer: -1
+ my_parent: _nameless.0652f1121
+}
+
+ui::text : _nameless._.cover_img {
+ text: "<img src=/material/ui/radio/icon_online_radio.mat width=43 height=43>"
+ coords_l: &40800000
+ coords_r: &423ccccd
+ coords_t: &423ccccd
+ coords_b: &407fff9a
+ area_l: &c3930a40
+ area_r: &c3930a40
+ area_t: &c2f449c3
+ area_b: &c2f449c3
+ id: 140
+ layer: 3
+ tab: -1
+ pointer: -1
+ my_parent: _nameless._.radio
+}
+
+ui::text : _nameless._.paused {
+ text: "<img src=/material/ui/radio/player_paused.mat width=37 height=37>"
+ coords_l: &4335999a
+ coords_r: &435a6666
+ coords_t: &42300000
+ coords_b: &40e66666
+ area_l: &c290a3da
+ area_r: &c290a3da
+ area_t: &c2c88313
+ area_b: &c2c88313
+ id: 150
+ layer: 3
+ tab: -1
+ pointer: -1
+ my_parent: _nameless._.radio
+}
+
+ui::text : _nameless._.playing {
+ text: "<img width=294 height=294 src=/material/ui/radio/player_animation.mat>"
+ coords_l: &4335999a
+ coords_r: &435a6666
+ coords_t: &42300000
+ coords_b: &40e66666
+ area_l: &c290a3da
+ area_r: &c290a3da
+ area_t: &c2c88313
+ area_b: &c2c88313
+ id: 151
+ layer: 3
+ tab: -1
+ pointer: -1
+ my_parent: _nameless._.radio
+}
+
+ui::group : _nameless.334.41b0 {
+ fitting: false
+ my_children: 2
+ my_children[0]: _nameless.1ba.2730
+ my_children[1]: _nameless.1ba.4f90
+ coords_l: &42533333
+ coords_r: &4335999a
+ coords_t: &42200000
+ coords_b: &41333333
+ area_l: &42533333
+ area_r: &4335999a
+ area_t: &42200000
+ area_b: &41333333
+ id: 112
+ layer: 15
+ tab: -1
+ pointer: -1
+ my_parent: _nameless._.radio
+}
+
+ui::portal : _nameless.1ba.2730 {
+ child_path: "/ui/no_minimap_80/radio_text.sii"
+ hslider_id: -1
+ vslider_id: -1
+ fitting: false
+ my_children: 0
+ coords_l: &42533333
+ coords_r: &4335999a
+ coords_t: &42200000
+ coords_b: &41cccccd
+ area_l: &42533333
+ area_r: &4335999a
+ area_t: &42200000
+ area_b: &41cccccd
+ id: 1
+ layer: 16
+ tab: -1
+ pointer: -1
+ my_parent: _nameless.334.41b0
+}
+
+ui::portal : _nameless.1ba.4f90 {
+ child_path: "/ui/no_minimap_80/radio_text.sii"
+ hslider_id: -1
+ vslider_id: -1
+ fitting: false
+ my_children: 0
+ coords_l: &42533333
+ coords_r: &4335999a
+ coords_t: &41cccccd
+ coords_b: &41333333
+ area_l: &42533333
+ area_r: &4335999a
+ area_t: &41cccccd
+ area_b: &41333333
+ id: 2
+ layer: 16
+ tab: -1
+ pointer: -1
+ my_parent: _nameless.334.41b0
+}
+
+ui::group : _nameless.14b.3490 {
+ fitting: true
+ my_children: 3
+ my_children[0]: _nameless.2ea.e970
+ my_children[1]: _nameless.2ca.86b0
+ my_children[2]: _nameless.2ca.85a0
+ coords_l: &42533333
+ coords_r: &4335999a
+ coords_t: &42433333
+ coords_b: &4099999a
+ area_l: &42533333
+ area_r: &4335999a
+ area_t: &42433333
+ area_b: &4099999a
+ id: 113
+ layer: 15
+ tab: -1
+ pointer: -1
+ my_parent: _nameless._.radio
+}
+
+ui::text : _nameless.2ea.e970 {
+ text: "<offset vshift=6><align vstyle=center><color value=FFFFFFFF><img src=/material/ui/radio/offline_station/escape_font.mat height=12 width=96></align>"
+ coords_l: &42533333
+ coords_r: &4335999a
+ coords_t: &42433333
+ coords_b: &42033333
+ area_l: 1
+ area_r: 0
+ area_t: 0
+ area_b: 1
+ id: 1
+ layer: 17
+ tab: -1
+ pointer: -1
+ my_parent: _nameless.14b.3490
+}
+
+ui::portal : _nameless.2ca.86b0 {
+ child_path: "/ui/no_minimap_80/radio_text.sii"
+ hslider_id: -1
+ vslider_id: -1
+ fitting: false
+ my_children: 0
+ coords_l: &42533333
+ coords_r: &4335999a
+ coords_t: &42066666
+ coords_b: &4199999a
+ area_l: &42533333
+ area_r: &4335999a
+ area_t: &42066666
+ area_b: &4199999a
+ id: 2
+ layer: 16
+ tab: -1
+ pointer: -1
+ my_parent: _nameless.14b.3490
+}
+
+ui::portal : _nameless.2ca.85a0 {
+ child_path: "/ui/no_minimap_80/radio_text.sii"
+ hslider_id: -1
+ vslider_id: -1
+ fitting: false
+ my_children: 0
+ coords_l: &42533333
+ coords_r: &4335999a
+ coords_t: &4199999a
+ coords_b: &4099999a
+ area_l: &42533333
+ area_r: &4335999a
+ area_t: &4199999a
+ area_b: &4099999a
+ id: 3
+ layer: 16
+ tab: -1
+ pointer: -1
+ my_parent: _nameless.14b.3490
+}
+
+ui::text : _nameless._.favorite.indicator {
+ text: "<img width=14 height=14 src=/material/ui/button/star_empty_n.mat>"
+ coords_l: &4350cccd
+ coords_r: &435e6666
+ coords_t: &42466666
+ coords_b: &42100000
+ area_l: &42e5eb8d
+ area_r: &42e5eb8d
+ area_t: &c06d919a
+ area_b: &c06d919a
+ id: 120
+ layer: 3
+ tab: -1
+ pointer: -1
+ my_parent: _nameless._.radio
+}
+
+}

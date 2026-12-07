@@ -1,0 +1,2352 @@
+SiiNunit
+{
+ui::window : _nameless.wnd {
+ window_handler: _nameless.29d.cc20
+ clip_children: false
+ keep_aspect: none
+ user_string_data: ""
+ first_direction_focus_id: 0
+ fitting: false
+ my_children: 3
+ my_children[0]: _nameless.245.bd40
+ my_children[1]: _nameless._.adviser.standard.position
+ my_children[2]: _nameless._.adviser.uk.prosition
+ coords_l: 0
+ coords_r: 1440
+ coords_t: 900
+ coords_b: 0
+ area_l: 0
+ area_r: 1440
+ area_t: 900
+ area_b: 0
+ id: 0
+ layer: 0
+ tab: -1
+ pointer: -1
+ my_parent: null
+}
+
+adviser_hud_dispatch_hdl : _nameless.29d.cc20 {
+ window_link: _nameless.wnd
+}
+
+# Scale the widget stack around its desktop anchor.
+ui::linear_layout : _nameless.245.bd40 {
+ sizing_mode: basic
+ background_padding_bottom: 0
+ background_padding_top: 0
+ background_padding_right: 0
+ background_padding_left: 0
+ background_size_computation_mode: legacy
+ background_size_computation_depth: 1
+ background_size_only_desired_depth: false
+ background_id: 0
+ reverse_order: false
+ outer_padding_y: 0
+ outer_padding_x: 0
+ inner_padding: 4
+ alignment_y: bottom
+ alignment_x: right
+ dimension: y
+ fitting: false
+ my_children: 8
+ my_children[0]: _nameless._.running.line.widget
+ my_children[1]: _nameless._.autoparking
+ my_children[2]: _nameless._.tourist.board
+ my_children[3]: _nameless._.radio
+ my_children[4]: _nameless._.finances
+ my_children[5]: _nameless._.damage
+ my_children[6]: _nameless._.job.info
+ my_children[7]: _nameless._.adviser.widget
+ coords_l: &44962000
+ coords_r: &44b22000
+ coords_t: &43f78000
+ coords_b: &41700000
+ area_l: &44962000
+ area_r: &44b22000
+ area_t: &43f78000
+ area_b: &41700000
+ id: 100
+ layer: 0
+ tab: -1
+ pointer: -1
+ my_parent: _nameless.wnd
+}
+
+ui::group : _nameless._.running.line.widget {
+ fitting: true
+ my_children: 3
+ my_children[0]: _nameless.179.29a0
+ my_children[1]: _nameless.316.4f40
+ my_children[2]: _nameless.15d.1e00
+ coords_l: &44962000
+ coords_r: &44b22000
+ coords_t: &441d9412
+ coords_b: &441860de
+ area_l: &44962000
+ area_r: &44b22000
+ area_t: &441d9412
+ area_b: &441860de
+ id: 2000
+ layer: 2
+ tab: -1
+ pointer: -1
+ my_parent: _nameless.245.bd40
+}
+
+ui::text_common : _nameless.179.29a0 {
+ value: FF1E1E1E
+ look_template: txt.window.bcg_rect4
+ text: ""
+ coords_l: &44962000
+ coords_r: &44b22000
+ coords_t: &441d9412
+ coords_b: &441860de
+ area_l: 1
+ area_r: 0
+ area_t: 0
+ area_b: 1
+ id: 2001
+ layer: 4
+ tab: -1
+ pointer: -1
+ my_parent: _nameless._.running.line.widget
+}
+
+ui::text : _nameless.316.4f40 {
+ text: "<img src=/material/ui/adviser/info.mat color=@@clr_txt@@ xscale=stretch yscale=stretch>"
+ coords_l: &4496a000
+ coords_r: &4498399a
+ coords_t: &441c9412
+ coords_b: &441960de
+ area_l: 1
+ area_r: 0
+ area_t: 0
+ area_b: 1
+ id: 0
+ layer: 5
+ tab: -1
+ pointer: -1
+ my_parent: _nameless._.running.line.widget
+}
+
+ui::portal : _nameless.15d.1e00 {
+ child_path: "/ui/no_minimap_80/running_line.sii"
+ hslider_id: -1
+ vslider_id: -1
+ fitting: false
+ my_children: 0
+ coords_l: &4498b99a
+ coords_r: &44b22000
+ coords_t: &441d9412
+ coords_b: &441860de
+ area_l: &4498b99a
+ area_r: &44b22000
+ area_t: &441d9412
+ area_b: &441860de
+ id: 2300
+ layer: 5
+ tab: -1
+ pointer: -1
+ my_parent: _nameless._.running.line.widget
+}
+
+ui::group : _nameless._.autoparking {
+ fitting: true
+ my_children: 3
+ my_children[0]: _nameless.2d8.b020
+ my_children[1]: _nameless.297.c890
+ my_children[2]: _nameless.2d8.acc0
+ coords_l: &44962000
+ coords_r: &44b22000
+ coords_t: &441760de
+ coords_b: &44122dab
+ area_l: &44962000
+ area_r: &44b22000
+ area_t: &441760de
+ area_b: &44122dab
+ id: 3000
+ layer: 2
+ tab: -1
+ pointer: -1
+ my_parent: _nameless.245.bd40
+}
+
+ui::text_common : _nameless.2d8.b020 {
+ value: FF1E1E1E
+ look_template: txt.window.bcg_rect4
+ text: ""
+ coords_l: &44962000
+ coords_r: &44b22000
+ coords_t: &441760de
+ coords_b: &44122dab
+ area_l: 1
+ area_r: 0
+ area_t: 0
+ area_b: 1
+ id: 3001
+ layer: 4
+ tab: -1
+ pointer: -1
+ my_parent: _nameless._.autoparking
+}
+
+ui::text : _nameless.297.c890 {
+ text: "<img src=/material/ui/adviser/autoparking_on.mat color=@@clr_txt@@ xscale=stretch yscale=stretch>"
+ coords_l: &4496a000
+ coords_r: &4498399a
+ coords_t: &441660de
+ coords_b: &44132dab
+ area_l: 1
+ area_r: 0
+ area_t: 0
+ area_b: 1
+ id: 3010
+ layer: 5
+ tab: -1
+ pointer: -1
+ my_parent: _nameless._.autoparking
+}
+
+ui::text_common : _nameless.2d8.acc0 {
+ value: ""
+ look_template: txt.small.left
+ text: ""
+ coords_l: &4498b99a
+ coords_r: &44b22000
+ coords_t: &441760de
+ coords_b: &44122dab
+ area_l: 1
+ area_r: 0
+ area_t: 0
+ area_b: 1
+ id: 3020
+ layer: 24
+ tab: -1
+ pointer: -1
+ my_parent: _nameless._.autoparking
+}
+
+ui::group : _nameless._.tourist.board {
+ fitting: false
+ my_children: 5
+ my_children[0]: _nameless.4b2.ddf0
+ my_children[1]: _nameless.4b2.eff0
+ my_children[2]: _nameless.4b2.f2f0
+ my_children[3]: _nameless.4b2.e270
+ my_children[4]: _nameless.25f.0950
+ coords_l: &44962000
+ coords_r: &44b22000
+ coords_t: &44112dab
+ coords_b: &43c7f4f0
+ area_l: &44962000
+ area_r: &44b22000
+ area_t: &44112dab
+ area_b: &43c7f4f0
+ id: 8000
+ layer: 4
+ tab: -1
+ pointer: -1
+ my_parent: _nameless.245.bd40
+}
+
+ui::text_common : _nameless.4b2.ddf0 {
+ value: FF1E1E1E
+ look_template: txt.window.bcg_rect4
+ text: ""
+ coords_l: &44962000
+ coords_r: &44b22000
+ coords_t: &44112dab
+ coords_b: &43c7f4f0
+ area_l: 1
+ area_r: 0
+ area_t: 0
+ area_b: 1
+ id: 8001
+ layer: 24
+ tab: -1
+ pointer: -1
+ my_parent: _nameless._.tourist.board
+}
+
+ui::text_common : _nameless.4b2.eff0 {
+ value: 59595966
+ look_template: txt.window.bcg_rect4
+ text: ""
+ coords_l: &4496a000
+ coords_r: &44b1a000
+ coords_t: &44102dab
+ coords_b: &4407c745
+ area_l: 1
+ area_r: 0
+ area_t: 0
+ area_b: 1
+ id: 8002
+ layer: 25
+ tab: -1
+ pointer: -1
+ my_parent: _nameless._.tourist.board
+}
+
+ui::text_common : _nameless.4b2.f2f0 {
+ value: "Name|Area"
+ look_template: txt.tour_board
+ text: ""
+ coords_l: &4496a000
+ coords_r: &44b1a000
+ coords_t: &44102dab
+ coords_b: &4407c745
+ area_l: 1
+ area_r: 0
+ area_t: 0
+ area_b: 1
+ id: 8020
+ layer: 28
+ tab: -1
+ pointer: -1
+ my_parent: _nameless._.tourist.board
+}
+
+ui::text_common : _nameless.4b2.e270 {
+ value: "/material/postcard/background_postcard.mat|270|152|0.0|1.0|0.0|1.0"
+ look_template: txt.tour_image
+ text: ""
+ coords_l: &4496a000
+ coords_r: &44b1a000
+ coords_t: &44052dab
+ coords_b: &43cd8e8a
+ area_l: 1
+ area_r: 0
+ area_t: 0
+ area_b: 1
+ id: 8021
+ layer: 30
+ tab: -1
+ pointer: -1
+ my_parent: _nameless._.tourist.board
+}
+
+ui::text : _nameless.25f.0950 {
+ text: "<img src=/material/postcard/unlocked_postcard.mat width=216 height=122>"
+ coords_l: &4496a000
+ coords_r: &44b1a000
+ coords_t: &44052dab
+ coords_b: &43cd8e8a
+ area_l: 1
+ area_r: 0
+ area_t: 0
+ area_b: 1
+ id: 8022
+ layer: 31
+ tab: -1
+ pointer: -1
+ my_parent: _nameless._.tourist.board
+}
+
+ui::group : _nameless._.radio {
+ fitting: true
+ my_children: 2
+ my_children[0]: _nameless.367.8c60
+ my_children[1]: _nameless.309.4b80
+ coords_l: &44962000
+ coords_r: &44b22000
+ coords_t: &43c5f4f0
+ coords_b: &43ac4ccd
+ area_l: &44962000
+ area_r: &44b22000
+ area_t: &43c5f4f0
+ area_b: &43ac4ccd
+ id: 6000
+ layer: 2
+ tab: -1
+ pointer: -1
+ my_parent: _nameless.245.bd40
+}
+
+ui::text_common : _nameless.367.8c60 {
+ value: FF1E1E1E
+ look_template: txt.window.bcg_rect4
+ text: ""
+ coords_l: &44962000
+ coords_r: &44b22000
+ coords_t: &43c5f4f0
+ coords_b: &43ac5b56
+ area_l: 1
+ area_r: 0
+ area_t: 0
+ area_b: 1
+ id: 6001
+ layer: 4
+ tab: -1
+ pointer: -1
+ my_parent: _nameless._.radio
+}
+
+ui::portal : _nameless.309.4b80 {
+ child_path: "/ui/no_minimap_80/radio.sii"
+ hslider_id: -1
+ vslider_id: -1
+ fitting: false
+ my_children: 0
+ coords_l: &44962000
+ coords_r: &44b22000
+ coords_t: &43c5e666
+ coords_b: &43ac4ccd
+ area_l: &44962000
+ area_r: &44b22000
+ area_t: &43c5e666
+ area_b: &43ac4ccd
+ id: 6100
+ layer: 25
+ tab: -1
+ pointer: -1
+ my_parent: _nameless._.radio
+}
+
+ui::group : _nameless._.finances {
+ fitting: false
+ my_children: 3
+ my_children[0]: _nameless.1ac.2d80
+ my_children[1]: _nameless.15a.8b90
+ my_children[2]: _nameless.300.c460
+ coords_l: &44962000
+ coords_r: &44b22000
+ coords_t: &43aa4ccd
+ coords_b: &439fe666
+ area_l: &44962000
+ area_r: &44b22000
+ area_t: &43aa4ccd
+ area_b: &439fe666
+ id: 4000
+ layer: 4
+ tab: -1
+ pointer: -1
+ my_parent: _nameless.245.bd40
+}
+
+ui::text_common : _nameless.1ac.2d80 {
+ value: FF1E1E1E
+ look_template: txt.window.bcg_rect4
+ text: ""
+ coords_l: &44962000
+ coords_r: &44b22000
+ coords_t: &43aa4ccd
+ coords_b: &439fe666
+ area_l: 1
+ area_r: 0
+ area_t: 0
+ area_b: 1
+ id: 4001
+ layer: 24
+ tab: -1
+ pointer: -1
+ my_parent: _nameless._.finances
+}
+
+ui::text : _nameless.15a.8b90 {
+ text: "<img src=/material/ui/adviser/bank.mat color=@@clr_txt@@ xscale=stretch yscale=stretch>"
+ coords_l: &4496a000
+ coords_r: &4498399a
+ coords_t: &43a84ccd
+ coords_b: &43a1e666
+ area_l: 1
+ area_r: 0
+ area_t: 0
+ area_b: 1
+ id: 4010
+ layer: 25
+ tab: -1
+ pointer: -1
+ my_parent: _nameless._.finances
+}
+
+ui::text_common : _nameless.300.c460 {
+ value: "0|0"
+ look_template: txt.map.info
+ text: ""
+ coords_l: &4498b99a
+ coords_r: &44b1a000
+ coords_t: &43aa4ccd
+ coords_b: &439fe666
+ area_l: 1
+ area_r: 0
+ area_t: 0
+ area_b: 1
+ id: 4020
+ layer: 38
+ tab: -1
+ pointer: -1
+ my_parent: _nameless._.finances
+}
+
+ui::group : _nameless._.damage {
+ fitting: false
+ my_children: 2
+ my_children[0]: _nameless.1ac.6110
+ my_children[1]: _nameless.175.95a0
+ coords_l: &44962000
+ coords_r: &44b22000
+ coords_t: &439de666
+ coords_b: &43938000
+ area_l: &44962000
+ area_r: &44b22000
+ area_t: &439de666
+ area_b: &43938000
+ id: 5000
+ layer: 4
+ tab: -1
+ pointer: -1
+ my_parent: _nameless.245.bd40
+}
+
+ui::text_common : _nameless.1ac.6110 {
+ value: FF1E1E1E
+ look_template: txt.window.bcg_rect4
+ text: ""
+ coords_l: &44962000
+ coords_r: &44b22000
+ coords_t: &439de666
+ coords_b: &43938000
+ area_l: 1
+ area_r: 0
+ area_t: 0
+ area_b: 1
+ id: 5001
+ layer: 24
+ tab: -1
+ pointer: -1
+ my_parent: _nameless._.damage
+}
+
+ui::linear_layout : _nameless.175.95a0 {
+ sizing_mode: normalize
+ background_padding_bottom: 0
+ background_padding_top: 0
+ background_padding_right: 0
+ background_padding_left: 0
+ background_size_computation_mode: legacy
+ background_size_computation_depth: 1
+ background_size_only_desired_depth: false
+ background_id: 0
+ reverse_order: false
+ outer_padding_y: 0
+ outer_padding_x: 4
+ inner_padding: 3
+ alignment_y: center
+ alignment_x: left
+ dimension: x
+ fitting: false
+ my_children: 11
+ my_children[0]: _nameless.170.3440
+ my_children[1]: _nameless.1ad.b440
+ my_children[2]: _nameless.333.94e0
+ my_children[3]: _nameless.2c1.7650
+ my_children[4]: _nameless.164.4a70
+ my_children[5]: _nameless.1ad.ae00
+ my_children[6]: _nameless.333.b620
+ my_children[7]: _nameless.2c1.75e0
+ my_children[8]: _nameless.2cd.a3a0
+ my_children[9]: _nameless.1ad.6df0
+ my_children[10]: _nameless.333.c460
+ coords_l: &44962000
+ coords_r: &44b22000
+ coords_t: &439de666
+ coords_b: &43938000
+ area_l: &44962000
+ area_r: &44b22000
+ area_t: &439de666
+ area_b: &43938000
+ id: 5005
+ layer: 28
+ tab: -1
+ pointer: -1
+ my_parent: _nameless._.damage
+}
+
+ui::text_common : _nameless.170.3440 {
+ value: "/material/ui/adviser/truck_damage.mat"
+ look_template: txt.adviser.dmg_icon
+ text: ""
+ coords_l: &4496a000
+ coords_r: &4498399a
+ coords_t: &439de666
+ coords_b: &43938000
+ area_l: 1
+ area_r: 0
+ area_t: 0
+ area_b: 1
+ id: 5011
+ layer: 39
+ tab: -1
+ pointer: -1
+ my_parent: _nameless.175.95a0
+}
+
+ui::text_common : _nameless.1ad.b440 {
+ value: "0%"
+ look_template: txt.small.center
+ text: ""
+ coords_l: &4498a000
+ coords_r: &449beccd
+ coords_t: &439de666
+ coords_b: &43938000
+ area_l: &4498a000
+ area_r: &449beccd
+ area_t: &439de666
+ area_b: &43938000
+ id: 5012
+ layer: 36
+ tab: -1
+ pointer: -1
+ my_parent: _nameless.175.95a0
+}
+
+ui::parent_sized_view : _nameless.333.94e0 {
+ y_max_pixels: 0
+ x_max_pixels: 256
+ y_min_pixels: 0
+ x_min_pixels: 10
+ y_size_percent: 0
+ x_size_percent: 50
+ fitting: false
+ my_children: 1
+ my_children[0]: _nameless.3e8.e060
+ coords_l: &449c5333
+ coords_r: &449ef555
+ coords_t: &43998000
+ coords_b: &4397e666
+ area_l: &449c5333
+ area_r: &449ef555
+ area_t: &43998000
+ area_b: &4397e666
+ id: 5013
+ layer: 30
+ tab: -1
+ pointer: -1
+ my_parent: _nameless.175.95a0
+}
+
+ui::text_common : _nameless.3e8.e060 {
+ value: ""
+ look_template: txt.adviser.damagebar
+ text: ""
+ coords_l: &449c5333
+ coords_r: &449ef555
+ coords_t: &43998000
+ coords_b: &4397e666
+ area_l: &449c5333
+ area_r: &449ef555
+ area_t: &43998000
+ area_b: &4397e666
+ id: 5014
+ layer: 29
+ tab: -1
+ pointer: -1
+ my_parent: _nameless.333.94e0
+}
+
+ui::padding : _nameless.2c1.7650 {
+ coords_l: &449ef555
+ coords_r: &449ff555
+ coords_t: &439de666
+ coords_b: &43938000
+ area_l: 1
+ area_r: 0
+ area_t: 0
+ area_b: 1
+ id: 5015
+ layer: 38
+ tab: -1
+ pointer: -1
+ my_parent: _nameless.175.95a0
+}
+
+ui::text_common : _nameless.164.4a70 {
+ value: "/material/ui/adviser/trailer_damage.mat"
+ look_template: txt.adviser.dmg_icon
+ text: ""
+ coords_l: &449ff555
+ coords_r: &44a18eee
+ coords_t: &439de666
+ coords_b: &43938000
+ area_l: 1
+ area_r: 0
+ area_t: 0
+ area_b: 1
+ id: 5021
+ layer: 40
+ tab: -1
+ pointer: -1
+ my_parent: _nameless.175.95a0
+}
+
+ui::text_common : _nameless.1ad.ae00 {
+ value: "0%"
+ look_template: txt.small.center
+ text: ""
+ coords_l: &44a1f555
+ coords_r: &44a54222
+ coords_t: &439de666
+ coords_b: &43938000
+ area_l: 1
+ area_r: 0
+ area_t: 0
+ area_b: 1
+ id: 5022
+ layer: 37
+ tab: -1
+ pointer: -1
+ my_parent: _nameless.175.95a0
+}
+
+ui::parent_sized_view : _nameless.333.b620 {
+ y_max_pixels: 0
+ x_max_pixels: 256
+ y_min_pixels: 0
+ x_min_pixels: 10
+ y_size_percent: 0
+ x_size_percent: 50
+ fitting: false
+ my_children: 1
+ my_children[0]: _nameless.3e8.fe10
+ coords_l: &44a5a888
+ coords_r: &44a84aaa
+ coords_t: &43998000
+ coords_b: &4397e666
+ area_l: &44a5a888
+ area_r: &44a84aaa
+ area_t: &43998000
+ area_b: &4397e666
+ id: 5023
+ layer: 31
+ tab: -1
+ pointer: -1
+ my_parent: _nameless.175.95a0
+}
+
+ui::text_common : _nameless.3e8.fe10 {
+ value: ""
+ look_template: txt.adviser.damagebar
+ text: ""
+ coords_l: &44a5a888
+ coords_r: &44a84aaa
+ coords_t: &43998000
+ coords_b: &4397e666
+ area_l: &44a5a888
+ area_r: &44a84aaa
+ area_t: &43998000
+ area_b: &4397e666
+ id: 5024
+ layer: 32
+ tab: -1
+ pointer: -1
+ my_parent: _nameless.333.b620
+}
+
+ui::padding : _nameless.2c1.75e0 {
+ coords_l: &44a84aaa
+ coords_r: &44a94aaa
+ coords_t: &439de666
+ coords_b: &43938000
+ area_l: 1
+ area_r: 0
+ area_t: 0
+ area_b: 1
+ id: 5025
+ layer: 39
+ tab: -1
+ pointer: -1
+ my_parent: _nameless.175.95a0
+}
+
+ui::text_common : _nameless.2cd.a3a0 {
+ value: "/material/ui/adviser/cargo_damage.mat "
+ look_template: txt.adviser.dmg_icon
+ text: ""
+ coords_l: &44a94aaa
+ coords_r: &44aae445
+ coords_t: &439de666
+ coords_b: &43938000
+ area_l: 1
+ area_r: 0
+ area_t: 0
+ area_b: 1
+ id: 5031
+ layer: 41
+ tab: -1
+ pointer: -1
+ my_parent: _nameless.175.95a0
+}
+
+ui::text_common : _nameless.1ad.6df0 {
+ value: "0%"
+ look_template: txt.small.center
+ text: ""
+ coords_l: &44ab4aab
+ coords_r: &44ae9778
+ coords_t: &439de666
+ coords_b: &43938000
+ area_l: 1
+ area_r: 0
+ area_t: 0
+ area_b: 1
+ id: 5032
+ layer: 38
+ tab: -1
+ pointer: -1
+ my_parent: _nameless.175.95a0
+}
+
+ui::parent_sized_view : _nameless.333.c460 {
+ y_max_pixels: 0
+ x_max_pixels: 256
+ y_min_pixels: 0
+ x_min_pixels: 10
+ y_size_percent: 0
+ x_size_percent: 50
+ fitting: false
+ my_children: 1
+ my_children[0]: _nameless.3e9.0db0
+ coords_l: &44aefdde
+ coords_r: &44b1a000
+ coords_t: &43998000
+ coords_b: &4397e666
+ area_l: &44aefdde
+ area_r: &44b1a000
+ area_t: &43998000
+ area_b: &4397e666
+ id: 5033
+ layer: 34
+ tab: -1
+ pointer: -1
+ my_parent: _nameless.175.95a0
+}
+
+ui::text_common : _nameless.3e9.0db0 {
+ value: ""
+ look_template: txt.adviser.damagebar
+ text: ""
+ coords_l: &44aefdde
+ coords_r: &44b1a000
+ coords_t: &43998000
+ coords_b: &4397e666
+ area_l: &44aefdde
+ area_r: &44b1a000
+ area_t: &43998000
+ area_b: &4397e666
+ id: 5034
+ layer: 35
+ tab: -1
+ pointer: -1
+ my_parent: _nameless.333.c460
+}
+
+ui::group : _nameless._.job.info {
+ fitting: false
+ my_children: 3
+ my_children[0]: _nameless.341.d400
+ my_children[1]: _nameless._.generic
+ my_children[2]: _nameless._.bus
+ coords_l: &44962000
+ coords_r: &44b22000
+ coords_t: &43918000
+ coords_b: &43563333
+ area_l: &44962000
+ area_r: &44b22000
+ area_t: &43918000
+ area_b: &43563333
+ id: 7000
+ layer: 4
+ tab: -1
+ pointer: -1
+ my_parent: _nameless.245.bd40
+}
+
+ui::text_common : _nameless.341.d400 {
+ value: FF1E1E1E
+ look_template: txt.window.bcg_rect4
+ text: ""
+ coords_l: &44962000
+ coords_r: &44b22000
+ coords_t: &43918000
+ coords_b: &43563333
+ area_l: 1
+ area_r: 0
+ area_t: 0
+ area_b: 1
+ id: 7001
+ layer: 24
+ tab: -1
+ pointer: -1
+ my_parent: _nameless._.job.info
+}
+
+ui::group : _nameless._.generic {
+ fitting: false
+ my_children: 2
+ my_children[0]: _nameless.379.21b8
+ my_children[1]: _nameless.3eb.2c20
+ coords_l: &4496a000
+ coords_r: &44b1a000
+ coords_t: &43918000
+ coords_b: &43570000
+ area_l: &4496a000
+ area_r: &44b1a000
+ area_t: &43918000
+ area_b: &43570000
+ id: 7002
+ layer: 48
+ tab: -1
+ pointer: -1
+ my_parent: _nameless._.job.info
+}
+
+ui::group : _nameless.379.21b8 {
+ fitting: false
+ my_children: 2
+ my_children[0]: _nameless.2cb.97e8
+ my_children[1]: _nameless.3eb.2440
+ coords_l: &4496a000
+ coords_r: &44b1a000
+ coords_t: &438f8000
+ coords_b: &437f0000
+ area_l: &4496a000
+ area_r: &44b1a000
+ area_t: &438f8000
+ area_b: &437f0000
+ id: 0
+ layer: 39
+ tab: -1
+ pointer: -1
+ my_parent: _nameless._.generic
+}
+
+ui::text_common : _nameless.2cb.97e8 {
+ value: 9A595959
+ look_template: txt.window.bcg_rect4
+ text: ""
+ coords_l: &4496a000
+ coords_r: &44b1a000
+ coords_t: &438f8000
+ coords_b: &437f0000
+ area_l: 1
+ area_r: 0
+ area_t: 0
+ area_b: 1
+ id: 7002
+ layer: 30
+ tab: -1
+ pointer: -1
+ my_parent: _nameless.379.21b8
+}
+
+ui::linear_layout : _nameless.3eb.2440 {
+ sizing_mode: basic
+ background_padding_bottom: 0
+ background_padding_top: 0
+ background_padding_right: 0
+ background_padding_left: 0
+ background_size_computation_mode: legacy
+ background_size_computation_depth: 1
+ background_size_only_desired_depth: false
+ background_id: 0
+ reverse_order: false
+ outer_padding_y: 0
+ outer_padding_x: 4
+ inner_padding: 4
+ alignment_y: center
+ alignment_x: left
+ dimension: x
+ fitting: false
+ my_children: 3
+ my_children[0]: _nameless.2cb.6fe8
+ my_children[1]: _nameless.3e7.e220
+ my_children[2]: _nameless.3ea.05d0
+ coords_l: &4496a000
+ coords_r: &44b1a000
+ coords_t: &438f8000
+ coords_b: &437f0000
+ area_l: &4496a000
+ area_r: &44b1a000
+ area_t: &438f8000
+ area_b: &437f0000
+ id: 0
+ layer: 42
+ tab: -1
+ pointer: -1
+ my_parent: _nameless.379.21b8
+}
+
+ui::text_common : _nameless.2cb.6fe8 {
+ value: "/material/ui/cargo_icons/clothes.mat"
+ look_template: txt.adviser.job_icon
+ text: ""
+ coords_l: &44972000
+ coords_r: &449b2000
+ coords_t: &438de666
+ coords_b: &4381199a
+ area_l: 1
+ area_r: 0
+ area_t: 0
+ area_b: 1
+ id: 7010
+ layer: 40
+ tab: -1
+ pointer: -1
+ my_parent: _nameless.3eb.2440
+}
+
+ui::parent_sized_view : _nameless.3e7.e220 {
+ y_max_pixels: 0
+ x_max_pixels: 0
+ y_min_pixels: 0
+ x_min_pixels: 0
+ y_size_percent: 100
+ x_size_percent: 100
+ fitting: false
+ my_children: 1
+ my_children[0]: _nameless.372.8098
+ coords_l: &449ba000
+ coords_r: &44a92000
+ coords_t: &438f8000
+ coords_b: &437f0000
+ area_l: &449ba000
+ area_r: &44a92000
+ area_t: &438f8000
+ area_b: &437f0000
+ id: 0
+ layer: 43
+ tab: -1
+ pointer: -1
+ my_parent: _nameless.3eb.2440
+}
+
+ui::linear_layout : _nameless.372.8098 {
+ sizing_mode: basic
+ background_padding_bottom: 0
+ background_padding_top: 0
+ background_padding_right: 0
+ background_padding_left: 0
+ background_size_computation_mode: legacy
+ background_size_computation_depth: 1
+ background_size_only_desired_depth: false
+ background_id: 0
+ reverse_order: false
+ outer_padding_y: 2
+ outer_padding_x: 0
+ inner_padding: 0
+ alignment_y: top
+ alignment_x: left
+ dimension: y
+ fitting: false
+ my_children: 2
+ my_children[0]: _nameless.398.e6c8
+ my_children[1]: _nameless.398.d418
+ coords_l: &449ba000
+ coords_r: &44a92000
+ coords_t: &438f8000
+ coords_b: &437f0000
+ area_l: &449ba000
+ area_r: &44a92000
+ area_t: &438f8000
+ area_b: &437f0000
+ id: 0
+ layer: 46
+ tab: -1
+ pointer: -1
+ my_parent: _nameless.3e7.e220
+}
+
+ui::parent_sized_view : _nameless.398.e6c8 {
+ y_max_pixels: 0
+ x_max_pixels: 0
+ y_min_pixels: 0
+ x_min_pixels: 0
+ y_size_percent: 50
+ x_size_percent: 100
+ fitting: false
+ my_children: 1
+ my_children[0]: _nameless.21d.5250
+ coords_l: &449ba000
+ coords_r: &44a92000
+ coords_t: &438eb333
+ coords_b: &43878000
+ area_l: &449ba000
+ area_r: &44a92000
+ area_t: &438eb333
+ area_b: &43878000
+ id: 0
+ layer: 47
+ tab: -1
+ pointer: -1
+ my_parent: _nameless.372.8098
+}
+
+ui::text_common : _nameless.21d.5250 {
+ value: Cargo
+ look_template: txt.normal.white.left
+ text: ""
+ coords_l: &449ba000
+ coords_r: &44a92000
+ coords_t: &438eb333
+ coords_b: &43878000
+ area_l: &449ba000
+ area_r: &44a92000
+ area_t: &438eb333
+ area_b: &43878000
+ id: 7011
+ layer: 41
+ tab: -1
+ pointer: -1
+ my_parent: _nameless.398.e6c8
+}
+
+ui::parent_sized_view : _nameless.398.d418 {
+ y_max_pixels: 0
+ x_max_pixels: 0
+ y_min_pixels: 0
+ x_min_pixels: 0
+ y_size_percent: 50
+ x_size_percent: 100
+ fitting: false
+ my_children: 1
+ my_children[0]: _nameless.411.3268
+ coords_l: &449ba000
+ coords_r: &44a92000
+ coords_t: &43878000
+ coords_b: &43804ccd
+ area_l: &449ba000
+ area_r: &44a92000
+ area_t: &43878000
+ area_b: &43804ccd
+ id: 0
+ layer: 47
+ tab: -1
+ pointer: -1
+ my_parent: _nameless.372.8098
+}
+
+ui::text_common : _nameless.411.3268 {
+ value: "9 t"
+ look_template: txt.normal.white.left
+ text: ""
+ coords_l: &449ba000
+ coords_r: &44a92000
+ coords_t: &43878000
+ coords_b: &43804ccd
+ area_l: &449ba000
+ area_r: &44a92000
+ area_t: &43878000
+ area_b: &43804ccd
+ id: 7012
+ layer: 41
+ tab: -1
+ pointer: -1
+ my_parent: _nameless.398.d418
+}
+
+ui::text_common : _nameless.3ea.05d0 {
+ value: "FF00AEFF|$999, 999 "
+ look_template: txt.normal.color.right
+ text: ""
+ coords_l: &44a9a000
+ coords_r: &44b12000
+ coords_t: &438f8000
+ coords_b: &437f0000
+ area_l: 1
+ area_r: 0
+ area_t: 0
+ area_b: 1
+ id: 7013
+ layer: 41
+ tab: -1
+ pointer: -1
+ my_parent: _nameless.3eb.2440
+}
+
+ui::linear_layout : _nameless.3eb.2c20 {
+ sizing_mode: basic
+ background_padding_bottom: 0
+ background_padding_top: 0
+ background_padding_right: 0
+ background_padding_left: 0
+ background_size_computation_mode: legacy
+ background_size_computation_depth: 1
+ background_size_only_desired_depth: false
+ background_id: 0
+ reverse_order: false
+ outer_padding_y: 4
+ outer_padding_x: 0
+ inner_padding: 4
+ alignment_y: top
+ alignment_x: left
+ dimension: y
+ fitting: false
+ my_children: 2
+ my_children[0]: _nameless.229.32d0
+ my_children[1]: _nameless.3eb.2830
+ coords_l: &4496a000
+ coords_r: &44b1a000
+ coords_t: &437f0000
+ coords_b: &43570000
+ area_l: &4496a000
+ area_r: &44b1a000
+ area_t: &437f0000
+ area_b: &43570000
+ id: 0
+ layer: 44
+ tab: -1
+ pointer: -1
+ my_parent: _nameless._.generic
+}
+
+ui::linear_layout : _nameless.229.32d0 {
+ sizing_mode: basic
+ background_padding_bottom: 0
+ background_padding_top: 0
+ background_padding_right: 0
+ background_padding_left: 0
+ background_size_computation_mode: legacy
+ background_size_computation_depth: 1
+ background_size_only_desired_depth: false
+ background_id: 0
+ reverse_order: false
+ outer_padding_y: 0
+ outer_padding_x: 0
+ inner_padding: 4
+ alignment_y: center
+ alignment_x: left
+ dimension: x
+ fitting: false
+ my_children: 2
+ my_children[0]: _nameless.229.3570
+ my_children[1]: _nameless.219.0350
+ coords_l: &4496a000
+ coords_r: &44b1a000
+ coords_t: &437b0000
+ coords_b: &436c999a
+ area_l: &4496a000
+ area_r: &44b1a000
+ area_t: &437b0000
+ area_b: &436c999a
+ id: 0
+ layer: 45
+ tab: -1
+ pointer: -1
+ my_parent: _nameless.3eb.2c20
+}
+
+ui::text : _nameless.229.3570 {
+ text: "<img src=/material/ui/adviser/destination.mat color=@@clr_txt@@ width=10 height=12 left=p-3 right=p19>"
+ coords_l: &4496a000
+ coords_r: &4498399a
+ coords_t: &43796666
+ coords_b: &436d6666
+ area_l: 1
+ area_r: 0
+ area_t: 0
+ area_b: 1
+ id: 0
+ layer: 25
+ tab: -1
+ pointer: -1
+ my_parent: _nameless.229.32d0
+}
+
+ui::text_common : _nameless.219.0350 {
+ value: "0|0"
+ look_template: txt.normal.white.left
+ text: ""
+ coords_l: &4498b99a
+ coords_r: &44b1a000
+ coords_t: &437b0000
+ coords_b: &436c999a
+ area_l: 1
+ area_r: 0
+ area_t: 0
+ area_b: 1
+ id: 7021
+ layer: 38
+ tab: -1
+ pointer: -1
+ my_parent: _nameless.229.32d0
+}
+
+ui::linear_layout : _nameless.3eb.2830 {
+ sizing_mode: basic
+ background_padding_bottom: 0
+ background_padding_top: 0
+ background_padding_right: 0
+ background_padding_left: 0
+ background_size_computation_mode: legacy
+ background_size_computation_depth: 1
+ background_size_only_desired_depth: false
+ background_id: 0
+ reverse_order: false
+ outer_padding_y: 0
+ outer_padding_x: 0
+ inner_padding: 4
+ alignment_y: center
+ alignment_x: left
+ dimension: x
+ fitting: false
+ my_children: 2
+ my_children[0]: _nameless.1f9.e850
+ my_children[1]: _nameless.341.d880
+ coords_l: &4496a000
+ coords_r: &44b1a000
+ coords_t: &4368999a
+ coords_b: &435a3333
+ area_l: &4496a000
+ area_r: &44b1a000
+ area_t: &4368999a
+ area_b: &435a3333
+ id: 0
+ layer: 45
+ tab: -1
+ pointer: -1
+ my_parent: _nameless.3eb.2c20
+}
+
+ui::text : _nameless.1f9.e850 {
+ text: "<img src=/material/ui/adviser/stopwatch.mat color=@@clr_txt@@ width=10 height=12 left=-0.12 right=0.94>"
+ coords_l: &4496a000
+ coords_r: &4498399a
+ coords_t: &4367cccd
+ coords_b: &435b0000
+ area_l: 1
+ area_r: 0
+ area_t: 0
+ area_b: 1
+ id: 0
+ layer: 25
+ tab: -1
+ pointer: -1
+ my_parent: _nameless.3eb.2830
+}
+
+ui::text_common : _nameless.341.d880 {
+ value: "0|0"
+ look_template: txt.small.left
+ text: ""
+ coords_l: &4498b99a
+ coords_r: &44b1a000
+ coords_t: &4368999a
+ coords_b: &435a3333
+ area_l: 1
+ area_r: 0
+ area_t: 0
+ area_b: 1
+ id: 7031
+ layer: 38
+ tab: -1
+ pointer: -1
+ my_parent: _nameless.3eb.2830
+}
+
+ui::group : _nameless._.bus {
+ fitting: false
+ my_children: 1
+ my_children[0]: _nameless.66f4.8ea8
+ coords_l: &4496a000
+ coords_r: &44b1a000
+ coords_t: &43918000
+ coords_b: &43570000
+ area_l: &4496a000
+ area_r: &44b1a000
+ area_t: &43918000
+ area_b: &43570000
+ id: 7003
+ layer: 49
+ tab: -1
+ pointer: -1
+ my_parent: _nameless._.job.info
+}
+
+ui::group : _nameless.66f4.8ea8 {
+ fitting: false
+ my_children: 3
+ my_children[0]: _nameless.6707.f7b8
+ my_children[1]: _nameless.6708.01b8
+ my_children[2]: _nameless.6707.feb8
+ coords_l: &4496a000
+ coords_r: &44b1a000
+ coords_t: &438f8000
+ coords_b: &437f0000
+ area_l: &4496a000
+ area_r: &44b1a000
+ area_t: &438f8000
+ area_b: &437f0000
+ id: 0
+ layer: 50
+ tab: -1
+ pointer: -1
+ my_parent: _nameless._.bus
+}
+
+ui::linear_layout : _nameless.6707.f7b8 {
+ sizing_mode: basic
+ background_padding_bottom: 0
+ background_padding_top: 0
+ background_padding_right: 0
+ background_padding_left: 0
+ background_size_computation_mode: legacy
+ background_size_computation_depth: 1
+ background_size_only_desired_depth: false
+ background_id: 0
+ reverse_order: false
+ outer_padding_y: 0
+ outer_padding_x: 0
+ inner_padding: 3
+ alignment_y: bottom
+ alignment_x: left
+ dimension: x
+ fitting: false
+ my_children: 3
+ my_children[0]: _nameless.67be.2ea8
+ my_children[1]: _nameless.67be.3268
+ my_children[2]: _nameless.67be.34e8
+ coords_l: &4496a000
+ coords_r: &44b1a000
+ coords_t: &438f8000
+ coords_b: &437f0000
+ area_l: &4496a000
+ area_r: &44b1a000
+ area_t: &438f8000
+ area_b: &437f0000
+ id: 0
+ layer: 51
+ tab: -1
+ pointer: -1
+ my_parent: _nameless.66f4.8ea8
+}
+
+ui::text_common : _nameless.67be.2ea8 {
+ value: 9A595959
+ look_template: txt.background.flat
+ text: ""
+ coords_l: &4496a000
+ coords_r: &449aa000
+ coords_t: &438f8000
+ coords_b: &437f0000
+ area_l: 1
+ area_r: 0
+ area_t: 0
+ area_b: 1
+ id: 0
+ layer: 30
+ tab: -1
+ pointer: -1
+ my_parent: _nameless.6707.f7b8
+}
+
+ui::text_common : _nameless.67be.3268 {
+ value: 9A595959
+ look_template: txt.background.flat
+ text: ""
+ coords_l: &449b0666
+ coords_r: &44ab399a
+ coords_t: &438f8000
+ coords_b: &437f0000
+ area_l: 1
+ area_r: 0
+ area_t: 0
+ area_b: 1
+ id: 0
+ layer: 30
+ tab: -1
+ pointer: -1
+ my_parent: _nameless.6707.f7b8
+}
+
+ui::text_common : _nameless.67be.34e8 {
+ value: 9A595959
+ look_template: txt.background.flat
+ text: ""
+ coords_l: &44aba000
+ coords_r: &44b1a000
+ coords_t: &438f8000
+ coords_b: &437f0000
+ area_l: 1
+ area_r: 0
+ area_t: 0
+ area_b: 1
+ id: 0
+ layer: 30
+ tab: -1
+ pointer: -1
+ my_parent: _nameless.6707.f7b8
+}
+
+ui::linear_layout : _nameless.6708.01b8 {
+ sizing_mode: basic
+ background_padding_bottom: 0
+ background_padding_top: 0
+ background_padding_right: 0
+ background_padding_left: 0
+ background_size_computation_mode: legacy
+ background_size_computation_depth: 1
+ background_size_only_desired_depth: false
+ background_id: 0
+ reverse_order: false
+ outer_padding_y: 0
+ outer_padding_x: 0
+ inner_padding: 2
+ alignment_y: bottom
+ alignment_x: left
+ dimension: x
+ fitting: false
+ my_children: 3
+ my_children[0]: _nameless.67be.2ae8
+ my_children[1]: _nameless.672e.aef8
+ my_children[2]: _nameless.6715.7ec8
+ coords_l: &4496a000
+ coords_r: &44b1a000
+ coords_t: &438f8000
+ coords_b: &437f0000
+ area_l: &4496a000
+ area_r: &44b1a000
+ area_t: &438f8000
+ area_b: &437f0000
+ id: 0
+ layer: 52
+ tab: -1
+ pointer: -1
+ my_parent: _nameless.66f4.8ea8
+}
+
+ui::text_common : _nameless.67be.2ae8 {
+ value: ""
+ look_template: txt.hud.bus_job.satisfaction
+ text: ""
+ coords_l: &4496a000
+ coords_r: &449aa000
+ coords_t: &438f8000
+ coords_b: &437f0000
+ area_l: 1
+ area_r: 0
+ area_t: 0
+ area_b: 1
+ id: 7100
+ layer: 53
+ tab: -1
+ pointer: -1
+ my_parent: _nameless.6708.01b8
+}
+
+ui::text_common : _nameless.672e.aef8 {
+ value: ""
+ look_template: txt.small.center
+ text: ""
+ coords_l: &449ad333
+ coords_r: &44ab0666
+ coords_t: &438f8000
+ coords_b: &437f0000
+ area_l: 1
+ area_r: 0
+ area_t: 0
+ area_b: 1
+ id: 7110
+ layer: 53
+ tab: -1
+ pointer: -1
+ my_parent: _nameless.6708.01b8
+}
+
+ui::linear_layout : _nameless.6715.7ec8 {
+ sizing_mode: basic
+ background_padding_bottom: 0
+ background_padding_top: 0
+ background_padding_right: 0
+ background_padding_left: 0
+ background_size_computation_mode: legacy
+ background_size_computation_depth: 1
+ background_size_only_desired_depth: false
+ background_id: 0
+ reverse_order: false
+ outer_padding_y: 0
+ outer_padding_x: 0
+ inner_padding: 0
+ alignment_y: center
+ alignment_x: center
+ dimension: x
+ fitting: false
+ my_children: 2
+ my_children[0]: _nameless.6720.3f88
+ my_children[1]: _nameless.6720.76d8
+ coords_l: &44ab399a
+ coords_r: &44b16ccd
+ coords_t: &438f8000
+ coords_b: &437f0000
+ area_l: &44ab399a
+ area_r: &44b16ccd
+ area_t: &438f8000
+ area_b: &437f0000
+ id: 0
+ layer: 54
+ tab: -1
+ pointer: -1
+ my_parent: _nameless.6708.01b8
+}
+
+ui::text_common : _nameless.6720.3f88 {
+ value: ""
+ look_template: txt.small.center
+ text: ""
+ coords_l: &44ac5333
+ coords_r: &44ae5333
+ coords_t: &438f8000
+ coords_b: &437f0000
+ area_l: 1
+ area_r: 0
+ area_t: 0
+ area_b: 1
+ id: 7120
+ layer: 55
+ tab: -1
+ pointer: -1
+ my_parent: _nameless.6715.7ec8
+}
+
+ui::text : _nameless.6720.76d8 {
+ text: "<img src=/material/ui/bus/passengers.mat xscale=stretch yscale=stretch>"
+ coords_l: &44ae5333
+ coords_r: &44b05333
+ coords_t: &438b8000
+ coords_b: &43838000
+ area_l: 1
+ area_r: 0
+ area_t: 0
+ area_b: 1
+ id: 0
+ layer: 56
+ tab: -1
+ pointer: -1
+ my_parent: _nameless.6715.7ec8
+}
+
+ui::linear_layout : _nameless.6707.feb8 {
+ sizing_mode: basic
+ background_padding_bottom: 0
+ background_padding_top: 0
+ background_padding_right: 0
+ background_padding_left: 0
+ background_size_computation_mode: legacy
+ background_size_computation_depth: 1
+ background_size_only_desired_depth: false
+ background_id: 0
+ reverse_order: false
+ outer_padding_y: 4
+ outer_padding_x: 0
+ inner_padding: 4
+ alignment_y: top
+ alignment_x: left
+ dimension: y
+ fitting: false
+ my_children: 2
+ my_children[0]: _nameless.6707.ffb8
+ my_children[1]: _nameless.6708.00b8
+ coords_l: &4496a000
+ coords_r: &44b1a000
+ coords_t: &437f0000
+ coords_b: &43570000
+ area_l: &4496a000
+ area_r: &44b1a000
+ area_t: &437f0000
+ area_b: &43570000
+ id: 0
+ layer: 44
+ tab: -1
+ pointer: -1
+ my_parent: _nameless.66f4.8ea8
+}
+
+ui::linear_layout : _nameless.6707.ffb8 {
+ sizing_mode: basic
+ background_padding_bottom: 0
+ background_padding_top: 0
+ background_padding_right: 0
+ background_padding_left: 0
+ background_size_computation_mode: legacy
+ background_size_computation_depth: 1
+ background_size_only_desired_depth: false
+ background_id: 0
+ reverse_order: false
+ outer_padding_y: 0
+ outer_padding_x: 0
+ inner_padding: 4
+ alignment_y: center
+ alignment_x: left
+ dimension: x
+ fitting: false
+ my_children: 2
+ my_children[0]: _nameless.670b.5678
+ my_children[1]: _nameless.67be.3b28
+ coords_l: &4496a000
+ coords_r: &44b1a000
+ coords_t: &437b0000
+ coords_b: &436c999a
+ area_l: &4496a000
+ area_r: &44b1a000
+ area_t: &437b0000
+ area_b: &436c999a
+ id: 0
+ layer: 45
+ tab: -1
+ pointer: -1
+ my_parent: _nameless.6707.feb8
+}
+
+ui::text : _nameless.670b.5678 {
+ text: "<img src=/material/ui/adviser/bus_stop.mat color=@@clr_txt@@ width=13 height=13>"
+ coords_l: &4496a000
+ coords_r: &4498399a
+ coords_t: &437a3333
+ coords_b: &436d6666
+ area_l: 1
+ area_r: 0
+ area_t: 0
+ area_b: 1
+ id: 0
+ layer: 25
+ tab: -1
+ pointer: -1
+ my_parent: _nameless.6707.ffb8
+}
+
+ui::text_common : _nameless.67be.3b28 {
+ value: "0|0"
+ look_template: txt.normal.white.left
+ text: ""
+ coords_l: &4498b99a
+ coords_r: &44b1a000
+ coords_t: &437b0000
+ coords_b: &436c999a
+ area_l: 1
+ area_r: 0
+ area_t: 0
+ area_b: 1
+ id: 7130
+ layer: 38
+ tab: -1
+ pointer: -1
+ my_parent: _nameless.6707.ffb8
+}
+
+ui::linear_layout : _nameless.6708.00b8 {
+ sizing_mode: basic
+ background_padding_bottom: 0
+ background_padding_top: 0
+ background_padding_right: 0
+ background_padding_left: 0
+ background_size_computation_mode: legacy
+ background_size_computation_depth: 1
+ background_size_only_desired_depth: false
+ background_id: 0
+ reverse_order: false
+ outer_padding_y: 0
+ outer_padding_x: 0
+ inner_padding: 4
+ alignment_y: center
+ alignment_x: left
+ dimension: x
+ fitting: false
+ my_children: 2
+ my_children[0]: _nameless.670b.5788
+ my_children[1]: _nameless.67be.3c68
+ coords_l: &4496a000
+ coords_r: &44b1a000
+ coords_t: &4368999a
+ coords_b: &435a3333
+ area_l: &4496a000
+ area_r: &44b1a000
+ area_t: &4368999a
+ area_b: &435a3333
+ id: 0
+ layer: 45
+ tab: -1
+ pointer: -1
+ my_parent: _nameless.6707.feb8
+}
+
+ui::text : _nameless.670b.5788 {
+ text: "<img src=/material/ui/adviser/stopwatch.mat color=@@clr_txt@@ width=10 height=12 left=-0.12 right=0.94>"
+ coords_l: &4496a000
+ coords_r: &4498399a
+ coords_t: &4367cccd
+ coords_b: &435b0000
+ area_l: 1
+ area_r: 0
+ area_t: 0
+ area_b: 1
+ id: 0
+ layer: 25
+ tab: -1
+ pointer: -1
+ my_parent: _nameless.6708.00b8
+}
+
+ui::text_common : _nameless.67be.3c68 {
+ value: "0|0"
+ look_template: txt.small.left
+ text: ""
+ coords_l: &4498b99a
+ coords_r: &44b1a000
+ coords_t: &4368999a
+ coords_b: &435a3333
+ area_l: 1
+ area_r: 0
+ area_t: 0
+ area_b: 1
+ id: 7140
+ layer: 38
+ tab: -1
+ pointer: -1
+ my_parent: _nameless.6708.00b8
+}
+
+ui::linear_layout : _nameless._.adviser.widget {
+ sizing_mode: basic
+ background_padding_bottom: 0
+ background_padding_top: 0
+ background_padding_right: 0
+ background_padding_left: 0
+ background_size_computation_mode: occupied_area
+ background_size_computation_depth: 1
+ background_size_only_desired_depth: false
+ background_id: 1001
+ reverse_order: false
+ outer_padding_y: 0
+ outer_padding_x: 0
+ inner_padding: 1
+ alignment_y: bottom
+ alignment_x: center
+ dimension: y
+ fitting: true
+ my_children: 4
+ my_children[0]: _nameless.179.0fc0
+ my_children[1]: _nameless._.current.status
+ my_children[2]: _nameless.239.6290
+ my_children[3]: _nameless._.no_minimap.compat
+ coords_l: &44962000
+ coords_r: &44b22000
+ coords_t: &426f3333
+ coords_b: &41700000
+ area_l: &44962000
+ area_r: &44b22000
+ area_t: &426f3333
+ area_b: &41700000
+ id: 1000
+ layer: 1
+ tab: -1
+ pointer: -1
+ my_parent: _nameless.245.bd40
+}
+
+ui::group : _nameless._.no_minimap.compat {
+ fitting: false
+ my_children: 6
+ my_children[0]: _nameless.16d.35c0
+ my_children[1]: _nameless.179.1560
+ my_children[2]: _nameless.2aa.ab20
+ my_children[3]: _nameless.221.60a0
+ my_children[4]: _nameless.2b3.5be0
+ my_children[5]: _nameless.3f5.9960
+ coords_l: &44962000
+ coords_r: &44962000
+ coords_t: &41700000
+ coords_b: &41700000
+ area_l: &44962000
+ area_r: &44962000
+ area_t: &41700000
+ area_b: &41700000
+ id: 0
+ layer: 0
+ tab: -1
+ pointer: -1
+ my_parent: _nameless._.adviser.widget
+}
+
+
+ui::text_common : _nameless.179.0fc0 {
+ value: FF1E1E1E
+ look_template: txt.window.bcg_rect4
+ text: ""
+ coords_l: &44962000
+ coords_r: &44b22000
+ coords_t: &426f3333
+ coords_b: &41700000
+ area_l: 1
+ area_r: 0
+ area_t: 0
+ area_b: 1
+ id: 1001
+ layer: 4
+ tab: -1
+ pointer: -1
+ my_parent: _nameless._.adviser.widget
+}
+
+ui_map : _nameless.16d.35c0 {
+ fitting: false
+ my_children: 0
+ coords_l: &458c0e66
+ coords_r: &4592ce66
+ coords_t: &433c999a
+ coords_b: &42126666
+ area_l: 1
+ area_r: 0
+ area_t: 0
+ area_b: 1
+ id: 1700
+ layer: 10
+ tab: -1
+ pointer: -1
+ my_parent: _nameless._.no_minimap.compat
+}
+
+ui::text_common : _nameless.179.1560 {
+ value: ""
+ look_template: null
+ text: ""
+ coords_l: &458c2e66
+ coords_r: &4592ae66
+ coords_t: &43030000
+ coords_b: &42c46666
+ area_l: 1
+ area_r: 0
+ area_t: 0
+ area_b: 1
+ id: 1770
+ layer: 15
+ tab: -1
+ pointer: -1
+ my_parent: _nameless._.no_minimap.compat
+}
+
+ui::linear_layout : _nameless.2aa.ab20 {
+ sizing_mode: basic
+ background_padding_bottom: 0
+ background_padding_top: 0
+ background_padding_right: 0
+ background_padding_left: 0
+ background_size_computation_mode: legacy
+ background_size_computation_depth: 1
+ background_size_only_desired_depth: false
+ background_id: 0
+ reverse_order: true
+ outer_padding_y: 0
+ outer_padding_x: 0
+ inner_padding: 2
+ alignment_y: top
+ alignment_x: right
+ dimension: x
+ fitting: false
+ my_children: 2
+ my_children[0]: _nameless.14f.20d0
+ my_children[1]: _nameless.256.ab30
+ coords_l: &458efb33
+ coords_r: &45929b33
+ coords_t: &4265999a
+ coords_b: &421f3333
+ area_l: &458efb33
+ area_r: &45929b33
+ area_t: &4265999a
+ area_b: &421f3333
+ id: 1400
+ layer: 18
+ tab: -1
+ pointer: -1
+ my_parent: _nameless._.no_minimap.compat
+}
+
+ui::text : _nameless.14f.20d0 {
+ text: "<img src=/material/ui/adviser/zoom.mat width=18 height=18>"
+ coords_l: &45920e66
+ coords_r: &45929b33
+ coords_t: &4265999a
+ coords_b: &421f3333
+ area_l: 1
+ area_r: 0
+ area_t: 0
+ area_b: 1
+ id: 0
+ layer: 23
+ tab: -1
+ pointer: -1
+ my_parent: _nameless.2aa.ab20
+}
+
+ui::text_common : _nameless.256.ab30 {
+ value: F2
+ look_template: txt.small.right
+ text: ""
+ coords_l: &458ef4cd
+ coords_r: &4592019a
+ coords_t: &4265999a
+ coords_b: &421f3333
+ area_l: 1
+ area_r: 0
+ area_t: 0
+ area_b: 1
+ id: 1401
+ layer: 24
+ tab: -1
+ pointer: -1
+ my_parent: _nameless.2aa.ab20
+}
+
+ui::text_common : _nameless.239.6290 {
+ value: "<img src=/material/ui/adviser/destination.mat width=11 height=14 color=@@clr_txt@@><offset hshift=5>20h 15min"
+ look_template: txt.small.center
+ text: ""
+ coords_l: &4496a000
+ coords_r: &44b1a000
+ coords_t: &42126666
+ coords_b: &41700000
+ area_l: 1
+ area_r: 0
+ area_t: 0
+ area_b: 1
+ id: 1200
+ layer: 23
+ tab: -1
+ pointer: -1
+ my_parent: _nameless._.adviser.widget
+}
+
+ui::text_common : _nameless.221.60a0 {
+ value: 100
+ look_template: txt.adv_navi_spd
+ text: ""
+ coords_l: &458c2800
+ coords_r: &458cf4cd
+ coords_t: &432f0000
+ coords_b: &43156666
+ area_l: 1
+ area_r: 0
+ area_t: 0
+ area_b: 1
+ id: 1302
+ layer: 21
+ tab: -1
+ pointer: -1
+ my_parent: _nameless._.no_minimap.compat
+}
+
+ui::text_common : _nameless.2b3.5be0 {
+ value: "0||@@clr_white@@"
+ look_template: txt.adv_speed
+ text: ""
+ coords_l: &458c0e66
+ coords_r: &458d0e66
+ coords_t: &434f0000
+ coords_b: &432f0000
+ area_l: 1
+ area_r: 0
+ area_t: 0
+ area_b: 1
+ id: 1301
+ layer: 20
+ tab: -1
+ pointer: -1
+ my_parent: _nameless._.no_minimap.compat
+}
+
+ui::text_common : _nameless.3f5.9960 {
+ value: 9A595959
+ look_template: txt.window.bcg_rect4
+ text: ""
+ coords_l: &458c0e66
+ coords_r: &458d0e66
+ coords_t: &434e3333
+ coords_b: &432e3333
+ area_l: 1
+ area_r: 0
+ area_t: 0
+ area_b: 1
+ id: 0
+ layer: 19
+ tab: -1
+ pointer: -1
+ my_parent: _nameless._.no_minimap.compat
+}
+
+ui::linear_layout : _nameless._.current.status {
+ sizing_mode: basic
+ background_padding_bottom: 0
+ background_padding_top: 0
+ background_padding_right: 0
+ background_padding_left: 0
+ background_size_computation_mode: legacy
+ background_size_computation_depth: 1
+ background_size_only_desired_depth: false
+ background_id: 0
+ reverse_order: false
+ outer_padding_y: 0
+ outer_padding_x: 0
+ inner_padding: 2
+ alignment_y: center
+ alignment_x: center
+ dimension: x
+ fitting: false
+ my_children: 3
+ my_children[0]: _nameless.178.f3a0
+ my_children[1]: _nameless.38d.0ab8
+ my_children[2]: _nameless.38c.f1b8
+ coords_l: &44962000
+ coords_r: &44b22000
+ coords_t: &426f3333
+ coords_b: &4215999a
+ area_l: &44962000
+ area_r: &44b22000
+ area_t: &426f3333
+ area_b: &4215999a
+ id: 0
+ layer: 23
+ tab: -1
+ pointer: -1
+ my_parent: _nameless._.adviser.widget
+}
+
+ui::text_common : _nameless.178.f3a0 {
+ value: "Tue 1:08 am"
+ look_template: txt.small.center
+ text: ""
+ coords_l: &4496a000
+ coords_r: &44a3d333
+ coords_t: &4268cccd
+ coords_b: &421c0000
+ area_l: 1
+ area_r: 0
+ area_t: 0
+ area_b: 1
+ id: 1101
+ layer: 17
+ tab: -1
+ pointer: -1
+ my_parent: _nameless._.current.status
+}
+
+
+ui::linear_layout : _nameless.38d.0ab8 {
+ sizing_mode: basic
+ background_padding_bottom: 0
+ background_padding_top: 0
+ background_padding_right: 0
+ background_padding_left: 0
+ background_size_computation_mode: legacy
+ background_size_computation_depth: 1
+ background_size_only_desired_depth: false
+ background_id: 0
+ reverse_order: false
+ outer_padding_y: 0
+ outer_padding_x: 4
+ inner_padding: 4
+ alignment_y: center
+ alignment_x: left
+ dimension: x
+ fitting: false
+ my_children: 2
+ my_children[0]: _nameless.3d7.4db8
+ my_children[1]: _nameless.3d7.2c48
+ coords_l: &44aa2000
+ coords_r: &44b0399a
+ coords_t: &425f3333
+ coords_b: &4225999a
+ area_l: &44aa2000
+ area_r: &44b0399a
+ area_t: &425f3333
+ area_b: &4225999a
+ id: 1102
+ layer: 24
+ tab: -1
+ pointer: -1
+ my_parent: _nameless._.current.status
+}
+
+ui::text_common : _nameless.3d7.4db8 {
+ value: "@@clr_white@@"
+ look_template: txt.adv.fat_icon
+ text: ""
+ coords_l: &44aaa000
+ coords_r: &44ac6ccd
+ coords_t: &4258cccd
+ coords_b: &4228cccd
+ area_l: 1
+ area_r: 0
+ area_t: 0
+ area_b: 1
+ id: 1108
+ layer: 17
+ tab: -1
+ pointer: -1
+ my_parent: _nameless.38d.0ab8
+}
+
+ui::group : _nameless.3d7.2c48 {
+ fitting: true
+ my_children: 2
+ my_children[0]: _nameless.430.cfa8
+ my_children[1]: _nameless.430.e818
+ coords_l: &44aceccd
+ coords_r: &44b0399a
+ coords_t: &4248cccd
+ coords_b: &423c0000
+ area_l: &44aceccd
+ area_r: &44b0399a
+ area_t: &4248cccd
+ area_b: &423c0000
+ id: 0
+ layer: 25
+ tab: -1
+ pointer: -1
+ my_parent: _nameless.38d.0ab8
+}
+
+ui::text : _nameless.430.cfa8 {
+ text: "<color value=@@clr_white@@><img src=/material/ui/white.mat xscale=stretch yscale=stretch>"
+ coords_l: &44aceccd
+ coords_r: &44ae6ccd
+ coords_t: &4248cccd
+ coords_b: &423c0000
+ area_l: 1
+ area_r: 0
+ area_t: 0
+ area_b: 1
+ id: 1104
+ layer: 25
+ tab: -1
+ pointer: -1
+ my_parent: _nameless.3d7.2c48
+}
+
+ui::text : _nameless.430.e818 {
+ text: "<color value=@@clr_inputline_border_d@@><img src=/material/ui/white.mat xscale=stretch yscale=stretch>"
+ coords_l: &44aceccd
+ coords_r: &44b0399a
+ coords_t: &4248cccd
+ coords_b: &423c0000
+ area_l: 1
+ area_r: 0
+ area_t: 0
+ area_b: 1
+ id: 1103
+ layer: 25
+ tab: -1
+ pointer: -1
+ my_parent: _nameless.3d7.2c48
+}
+
+ui::linear_layout : _nameless.38c.f1b8 {
+ sizing_mode: basic
+ background_padding_bottom: 0
+ background_padding_top: 0
+ background_padding_right: 0
+ background_padding_left: 0
+ background_size_computation_mode: legacy
+ background_size_computation_depth: 1
+ background_size_only_desired_depth: false
+ background_id: 0
+ reverse_order: false
+ outer_padding_y: 0
+ outer_padding_x: 4
+ inner_padding: 4
+ alignment_y: center
+ alignment_x: left
+ dimension: x
+ fitting: false
+ my_children: 2
+ my_children[0]: _nameless.3d7.3d78
+ my_children[1]: _nameless.3d7.4ef8
+ coords_l: &44aa2000
+ coords_r: &44b1b99a
+ coords_t: &425f3333
+ coords_b: &4225999a
+ area_l: &44aa2000
+ area_r: &44b1b99a
+ area_t: &425f3333
+ area_b: &4225999a
+ id: 1105
+ layer: 24
+ tab: -1
+ pointer: -1
+ my_parent: _nameless._.current.status
+}
+
+ui::text_common : _nameless.3d7.3d78 {
+ value: "@@clr_white@@"
+ look_template: txt.adv.md_break
+ text: ""
+ coords_l: &44aaa000
+ coords_r: &44ac6ccd
+ coords_t: &425f3333
+ coords_b: &4225999a
+ area_l: 1
+ area_r: 0
+ area_t: 0
+ area_b: 1
+ id: 1107
+ layer: 17
+ tab: -1
+ pointer: -1
+ my_parent: _nameless.38c.f1b8
+}
+
+ui::text_common : _nameless.3d7.4ef8 {
+ value: "58 min|@@clr_white@@"
+ look_template: txt.adv.time_break
+ text: ""
+ coords_l: &44aceccd
+ coords_r: &44b18666
+ coords_t: &425f3333
+ coords_b: &4225999a
+ area_l: 1
+ area_r: 0
+ area_t: 0
+ area_b: 1
+ id: 1106
+ layer: 17
+ tab: -1
+ pointer: -1
+ my_parent: _nameless.38c.f1b8
+}
+
+ui::group : _nameless._.adviser.standard.position {
+ fitting: false
+ my_children: 0
+ coords_l: 1201
+ coords_r: 1425
+ coords_t: 615
+ coords_b: 15
+ area_l: 1201
+ area_r: 1425
+ area_t: 615
+ area_b: 15
+ id: 50
+ layer: 3
+ tab: -1
+ pointer: -1
+ my_parent: _nameless.wnd
+}
+
+ui::group : _nameless._.adviser.uk.prosition {
+ fitting: false
+ my_children: 0
+ coords_l: 15
+ coords_r: 295
+ coords_t: 615
+ coords_b: 15
+ area_l: 15
+ area_r: 295
+ area_t: 615
+ area_b: 15
+ id: 60
+ layer: 3
+ tab: -1
+ pointer: -1
+ my_parent: _nameless.wnd
+}
+
+
+}
