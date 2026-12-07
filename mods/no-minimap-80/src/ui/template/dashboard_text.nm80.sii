@@ -2,7 +2,7 @@ SiiNunit
 {
 ui::text_template : txt.nm80.coach.face {
  name: "Coach Job Details satisfaction icon"
- text: "<offset hshift=3 vshift=9><img src=/material/ui/adviser/%0.mat width=30 height=30 color=%1>"
+ text: "<offset hshift=1 vshift=9><img src=/material/ui/adviser/%0.mat width=30 height=30 color=%1>"
  width: 40
  height: 40
 }
