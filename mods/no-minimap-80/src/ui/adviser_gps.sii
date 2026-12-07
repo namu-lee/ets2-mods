@@ -1084,7 +1084,7 @@ ui::parent_sized_view : _nameless.398.e6c8 {
 
 ui::text_common : _nameless.21d.5250 {
  value: Cargo
- look_template: txt.normal.white.left
+ look_template: txt.small.left
  text: ""
  coords_l: &449ba000
  coords_r: &44a92000
@@ -1128,7 +1128,7 @@ ui::parent_sized_view : _nameless.398.d418 {
 
 ui::text_common : _nameless.411.3268 {
  value: "9 t"
- look_template: txt.normal.white.left
+ look_template: txt.small.left
  text: ""
  coords_l: &449ba000
  coords_r: &44a92000
@@ -1255,7 +1255,7 @@ ui::text : _nameless.229.3570 {
 
 ui::text_common : _nameless.219.0350 {
  value: "0|0"
- look_template: txt.normal.white.left
+ look_template: txt.small.left
  text: ""
  coords_l: &4498b99a
  coords_r: &44b1a000
@@ -1384,117 +1384,26 @@ ui::group : _nameless.66f4.8ea8 {
  my_parent: _nameless._.bus
 }
 
-ui::linear_layout : _nameless.6707.f7b8 {
- sizing_mode: basic
- background_padding_bottom: 0
- background_padding_top: 0
- background_padding_right: 0
- background_padding_left: 0
- background_size_computation_mode: legacy
- background_size_computation_depth: 1
- background_size_only_desired_depth: false
- background_id: 0
- reverse_order: false
- outer_padding_y: 0
- outer_padding_x: 0
- inner_padding: 3
- alignment_y: bottom
- alignment_x: left
- dimension: x
- fitting: false
- my_children: 3
- my_children[0]: _nameless.67be.2ea8
- my_children[1]: _nameless.67be.3268
- my_children[2]: _nameless.67be.34e8
+ui::text_common : _nameless.6707.f7b8 {
+ value: 9A595959
+ look_template: txt.background.flat
+ text: ""
  coords_l: &4496a000
  coords_r: &44b1a000
  coords_t: &438f8000
  coords_b: &437f0000
- area_l: &4496a000
- area_r: &44b1a000
- area_t: &438f8000
- area_b: &437f0000
+ area_l: 1
+ area_r: 0
+ area_t: 0
+ area_b: 1
  id: 0
- layer: 51
+ layer: 30
  tab: -1
  pointer: -1
  my_parent: _nameless.66f4.8ea8
 }
 
-ui::text_common : _nameless.67be.2ea8 {
- value: 9A595959
- look_template: txt.background.flat
- text: ""
- coords_l: &4496a000
- coords_r: &449aa000
- coords_t: &438f8000
- coords_b: &437f0000
- area_l: 1
- area_r: 0
- area_t: 0
- area_b: 1
- id: 0
- layer: 30
- tab: -1
- pointer: -1
- my_parent: _nameless.6707.f7b8
-}
-
-ui::text_common : _nameless.67be.3268 {
- value: 9A595959
- look_template: txt.background.flat
- text: ""
- coords_l: &449b0666
- coords_r: &44ab399a
- coords_t: &438f8000
- coords_b: &437f0000
- area_l: 1
- area_r: 0
- area_t: 0
- area_b: 1
- id: 0
- layer: 30
- tab: -1
- pointer: -1
- my_parent: _nameless.6707.f7b8
-}
-
-ui::text_common : _nameless.67be.34e8 {
- value: 9A595959
- look_template: txt.background.flat
- text: ""
- coords_l: &44aba000
- coords_r: &44b1a000
- coords_t: &438f8000
- coords_b: &437f0000
- area_l: 1
- area_r: 0
- area_t: 0
- area_b: 1
- id: 0
- layer: 30
- tab: -1
- pointer: -1
- my_parent: _nameless.6707.f7b8
-}
-
-ui::linear_layout : _nameless.6708.01b8 {
- sizing_mode: basic
- background_padding_bottom: 0
- background_padding_top: 0
- background_padding_right: 0
- background_padding_left: 0
- background_size_computation_mode: legacy
- background_size_computation_depth: 1
- background_size_only_desired_depth: false
- background_id: 0
- reverse_order: false
- outer_padding_y: 0
- outer_padding_x: 0
- inner_padding: 2
- alignment_y: bottom
- alignment_x: left
- dimension: x
+ui::group : _nameless.6708.01b8 {
  fitting: false
  my_children: 3
  my_children[0]: _nameless.67be.2ae8
@@ -1517,7 +1426,7 @@ ui::linear_layout : _nameless.6708.01b8 {
 
 ui::text_common : _nameless.67be.2ae8 {
  value: ""
- look_template: txt.hud.bus_job.satisfaction
+ look_template: txt.nm80.coach.face
  text: ""
  coords_l: &4496a000
  coords_r: &449aa000
@@ -1538,8 +1447,8 @@ ui::text_common : _nameless.672e.aef8 {
  value: ""
  look_template: txt.small.center
  text: ""
- coords_l: &449ad333
- coords_r: &44ab0666
+ coords_l: 1237
+ coords_r: 1387.4
  coords_t: &438f8000
  coords_b: &437f0000
  area_l: 1
@@ -1574,12 +1483,12 @@ ui::linear_layout : _nameless.6715.7ec8 {
  my_children: 2
  my_children[0]: _nameless.6720.3f88
  my_children[1]: _nameless.6720.76d8
- coords_l: &44ab399a
- coords_r: &44b16ccd
+ coords_l: 1391.9
+ coords_r: 1420.7
  coords_t: &438f8000
  coords_b: &437f0000
- area_l: &44ab399a
- area_r: &44b16ccd
+ area_l: 1391.9
+ area_r: 1420.7
  area_t: &438f8000
  area_b: &437f0000
  id: 0
@@ -1593,8 +1502,8 @@ ui::text_common : _nameless.6720.3f88 {
  value: ""
  look_template: txt.small.center
  text: ""
- coords_l: &44ac5333
- coords_r: &44ae5333
+ coords_l: 1392.7
+ coords_r: 1406.7
  coords_t: &438f8000
  coords_b: &437f0000
  area_l: 1
@@ -1610,10 +1519,10 @@ ui::text_common : _nameless.6720.3f88 {
 
 ui::text : _nameless.6720.76d8 {
  text: "<img src=/material/ui/bus/passengers.mat xscale=stretch yscale=stretch>"
- coords_l: &44ae5333
- coords_r: &44b05333
- coords_t: &438b8000
- coords_b: &43838000
+ coords_l: 1406.7
+ coords_r: 1416.9
+ coords_t: 277
+ coords_b: 267
  area_l: 1
  area_r: 0
  area_t: 0
@@ -1716,7 +1625,7 @@ ui::text : _nameless.670b.5678 {
 
 ui::text_common : _nameless.67be.3b28 {
  value: "0|0"
- look_template: txt.normal.white.left
+ look_template: txt.small.left
  text: ""
  coords_l: &4498b99a
  coords_r: &44b1a000
@@ -1807,7 +1716,7 @@ ui::text_common : _nameless.67be.3c68 {
 
 ui::linear_layout : _nameless._.adviser.widget {
  sizing_mode: basic
- background_padding_bottom: 0
+ background_padding_bottom: -5
  background_padding_top: 0
  background_padding_right: 0
  background_padding_left: 0
@@ -1818,7 +1727,7 @@ ui::linear_layout : _nameless._.adviser.widget {
  reverse_order: false
  outer_padding_y: 0
  outer_padding_x: 0
- inner_padding: 1
+ inner_padding: 0
  alignment_y: bottom
  alignment_x: center
  dimension: y
@@ -1998,11 +1907,11 @@ ui::text_common : _nameless.256.ab30 {
 
 ui::text_common : _nameless.239.6290 {
  value: "<img src=/material/ui/adviser/destination.mat width=11 height=14 color=@@clr_txt@@><offset hshift=5>20h 15min"
- look_template: txt.small.center
+ look_template: txt.nm80.arrival
  text: ""
- coords_l: &4496a000
- coords_r: &44b1a000
- coords_t: &42126666
+ coords_l: 1204
+ coords_r: 1422
+ coords_t: 33.6
  coords_b: &41700000
  area_l: 1
  area_r: 0
@@ -2085,7 +1994,7 @@ ui::linear_layout : _nameless._.current.status {
  reverse_order: false
  outer_padding_y: 0
  outer_padding_x: 0
- inner_padding: 2
+ inner_padding: 3
  alignment_y: center
  alignment_x: center
  dimension: x
@@ -2114,7 +2023,7 @@ ui::text_common : _nameless.178.f3a0 {
  look_template: txt.small.center
  text: ""
  coords_l: &4496a000
- coords_r: &44a3d333
+ coords_r: 1299
  coords_t: &4268cccd
  coords_b: &421c0000
  area_l: 1
@@ -2141,7 +2050,7 @@ ui::linear_layout : _nameless.38d.0ab8 {
  background_id: 0
  reverse_order: false
  outer_padding_y: 0
- outer_padding_x: 4
+ outer_padding_x: 0
  inner_padding: 4
  alignment_y: center
  alignment_x: left
@@ -2151,11 +2060,11 @@ ui::linear_layout : _nameless.38d.0ab8 {
  my_children[0]: _nameless.3d7.4db8
  my_children[1]: _nameless.3d7.2c48
  coords_l: &44aa2000
- coords_r: &44b0399a
+ coords_r: 1407.8
  coords_t: &425f3333
  coords_b: &4225999a
  area_l: &44aa2000
- area_r: &44b0399a
+ area_r: 1407.8
  area_t: &425f3333
  area_b: &4225999a
  id: 1102
@@ -2250,8 +2159,8 @@ ui::linear_layout : _nameless.38c.f1b8 {
  background_id: 0
  reverse_order: false
  outer_padding_y: 0
- outer_padding_x: 4
- inner_padding: 4
+ outer_padding_x: 1
+ inner_padding: 0
  alignment_y: center
  alignment_x: left
  dimension: x
@@ -2259,12 +2168,12 @@ ui::linear_layout : _nameless.38c.f1b8 {
  my_children: 2
  my_children[0]: _nameless.3d7.3d78
  my_children[1]: _nameless.3d7.4ef8
- coords_l: &44aa2000
- coords_r: &44b1b99a
+ coords_l: 1341
+ coords_r: 1417.6
  coords_t: &425f3333
  coords_b: &4225999a
- area_l: &44aa2000
- area_r: &44b1b99a
+ area_l: 1341
+ area_r: 1417.6
  area_t: &425f3333
  area_b: &4225999a
  id: 1105
@@ -2274,12 +2183,13 @@ ui::linear_layout : _nameless.38c.f1b8 {
  my_parent: _nameless._.current.status
 }
 
+# Keep the HUD handler's icon slot. The time template draws the icon inline.
 ui::text_common : _nameless.3d7.3d78 {
  value: "@@clr_white@@"
- look_template: txt.adv.md_break
+ look_template: null
  text: ""
- coords_l: &44aaa000
- coords_r: &44ac6ccd
+ coords_l: 1342
+ coords_r: 1342
  coords_t: &425f3333
  coords_b: &4225999a
  area_l: 1
@@ -2295,10 +2205,10 @@ ui::text_common : _nameless.3d7.3d78 {
 
 ui::text_common : _nameless.3d7.4ef8 {
  value: "58 min|@@clr_white@@"
- look_template: txt.adv.time_break
+ look_template: txt.nm80.time_break
  text: ""
- coords_l: &44aceccd
- coords_r: &44b18666
+ coords_l: 1342
+ coords_r: 1416.6
  coords_t: &425f3333
  coords_b: &4225999a
  area_l: 1

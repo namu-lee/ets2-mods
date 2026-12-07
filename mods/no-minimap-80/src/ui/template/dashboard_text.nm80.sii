@@ -1,0 +1,20 @@
+SiiNunit
+{
+ui::text_template : txt.nm80.coach.face {
+ name: "Coach Job Details satisfaction icon"
+ text: "<offset hshift=3 vshift=9><img src=/material/ui/adviser/%0.mat width=30 height=30 color=%1>"
+ width: 40
+ height: 40
+}
+
+ui::text_template : txt.nm80.time_break {
+ name: "Adviser time to mandatory break"
+ text: "<align vstyle=top hstyle=right right=-4><img src=/material/ui/time_skip_icons/mandatory_break_s.mat color=%1 width=16.8 height=16.8><offset hshift=2><font face=/font/small.font><color value=%1>%0</font></align>"
+ height: 18
+}
+
+ui::text_template : txt.nm80.arrival {
+ name: "Adviser arrival time and distance"
+ text: "<align hstyle=center vstyle=center><font face=/font/small.font xscale=0.88 yscale=0.88><color value=@@clr_txt@@>%0</font></align>"
+}
+}

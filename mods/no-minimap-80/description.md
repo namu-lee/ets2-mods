@@ -2,6 +2,8 @@
 
 [Source code](https://github.com/namu-lee/ets2-mods)
 
+This mod is still experimental and hasn’t been tested in every scenario. You may encounter bugs.
+
 > ***Note:** This mod and the edition below replace the same Navigation widget layout. Enable only one at a time.*
 > - *[No Minimap](https://steamcommunity.com/sharedfiles/filedetails/?id=3841426514)*
 
