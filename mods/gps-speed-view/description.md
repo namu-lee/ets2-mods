@@ -9,7 +9,7 @@
 
 ## Description
 
-Adds a speed limit and current speed indicators to dashboard GPS, with adjusted pitch and position marker.
+A variant of [Dashboard GPS Speed](https://steamcommunity.com/sharedfiles/filedetails/?id=3841119859) with an adjusted 3D viewing angle and a lower vehicle position marker.
 - Supports all SCS trucks and Coaches equipped with a factory GPS.
 - Sets the dashboard GPS 3D pitch to 40°.
 - Moves the vehicle position marker about 30% below the center of the dashboard GPS.
