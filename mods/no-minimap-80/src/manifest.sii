@@ -3,7 +3,7 @@ SiiNunit
 mod_package : .no_minimap80
 {
     display_name: "No Miniamp: 80%"
-    package_version: "1.0.0"
+    package_version: "1.0.1"
     category[]: "ui"
     description_file: "mod_description.txt"
 }
