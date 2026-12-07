@@ -6,7 +6,6 @@ Original contributions are licensed under the GPLv3. See [LICENSE](LICENSE).
 
 | Mod | Steam Workshop |
 | --- | --- |
-| [Coach Map: Dealers & Agencies](mods/coach-map-dealers-and-agencies/) | [Link](https://steamcommunity.com/sharedfiles/filedetails/?id=3848478688) |
 | [Dashboard GPS Speed](mods/gps-speed/) | [Link](https://steamcommunity.com/sharedfiles/filedetails/?id=3841119859) |
 | [Dashboard GPS Speed: Enhanced View](mods/gps-speed-view/) | [Link](https://steamcommunity.com/sharedfiles/filedetails/?id=3842901227) |
 | [Driver-Side HUD](mods/driver-side-hud/) | [Link](https://steamcommunity.com/sharedfiles/filedetails/?id=3845665802) |
