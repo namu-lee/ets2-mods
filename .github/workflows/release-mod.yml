@@ -53,6 +53,11 @@ jobs:
           PACKAGE: ${{ steps.package.outputs.path }}
         run: |
           . .\.github\scripts\release-notes.ps1
+          gh release view "$env:GITHUB_REF_NAME" --json tagName 2>$null | Out-Null
+          if ($LASTEXITCODE -eq 0) {
+              gh release upload "$env:GITHUB_REF_NAME" "$env:PACKAGE" --clobber
+              exit $LASTEXITCODE
+          }
           $message = Get-ReleaseTagMessage
           $releaseNotes = @('--generate-notes')
           if (-not [string]::IsNullOrWhiteSpace($message)) {
