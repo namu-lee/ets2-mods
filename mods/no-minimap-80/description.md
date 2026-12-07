@@ -7,7 +7,7 @@
 
 ## Description
 
-Hides the HUD minimap and reduces the width and height of the Navigation panel and the widgets above it to 80% of their original size.
+A variant of [No Minimap](https://steamcommunity.com/sharedfiles/filedetails/?id=3841426514) with Route Advisor panels scaled to 80%.
 
 ## Compatibility
 
