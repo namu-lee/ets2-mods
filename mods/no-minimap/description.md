@@ -2,6 +2,9 @@
 
 [Source code](https://github.com/namu-lee/ets2-mods)
 
+> ***Note:** This mod and the edition below replace the same Navigation widget layout. Enable only one at a time.*
+> - *[No Miniamp: 80%](https://steamcommunity.com/sharedfiles/filedetails/?id=3852324339)*
+
 ## Description
 
 Hides the HUD minimap. Keep the Navigation widget enabled to see the clock, rest indicators, and route ETA.
