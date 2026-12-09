@@ -1911,7 +1911,7 @@ ui::text_common : _nameless.239.6290 {
  text: ""
  coords_l: 1204
  coords_r: 1422
- coords_t: 47
+ coords_t: 44
  coords_b: &41700000
  area_l: 1
  area_r: 0
@@ -1994,7 +1994,7 @@ ui::linear_layout : _nameless._.current.status {
  reverse_order: false
  outer_padding_y: 0
  outer_padding_x: 0
- inner_padding: 3
+ inner_padding: 1
  alignment_y: center
  alignment_x: center
  dimension: x
@@ -2005,11 +2005,11 @@ ui::linear_layout : _nameless._.current.status {
  my_children[2]: _nameless.38c.f1b8
  coords_l: &44962000
  coords_r: &44b22000
- coords_t: &426f3333
+ coords_t: 64.5
  coords_b: &4215999a
  area_l: &44962000
  area_r: &44b22000
- area_t: &426f3333
+ area_t: 64.5
  area_b: &4215999a
  id: 0
  layer: 23
@@ -2023,7 +2023,7 @@ ui::text_common : _nameless.178.f3a0 {
  look_template: txt.small.center
  text: ""
  coords_l: &4496a000
- coords_r: 1299
+ coords_r: 1301.6
  coords_t: &4268cccd
  coords_b: &421c0000
  area_l: 1
@@ -2168,14 +2168,14 @@ ui::linear_layout : _nameless.38c.f1b8 {
  my_children: 2
  my_children[0]: _nameless.3d7.3d78
  my_children[1]: _nameless.3d7.4ef8
- coords_l: 1341
+ coords_l: 1339
  coords_r: 1417.6
- coords_t: &425f3333
- coords_b: &4225999a
- area_l: 1341
+ coords_t: 61.4
+ coords_b: 35.4
+ area_l: 1339
  area_r: 1417.6
- area_t: &425f3333
- area_b: &4225999a
+ area_t: 61.4
+ area_b: 35.4
  id: 1105
  layer: 24
  tab: -1
@@ -2188,10 +2188,10 @@ ui::text_common : _nameless.3d7.3d78 {
  value: "@@clr_white@@"
  look_template: null
  text: ""
- coords_l: 1342
- coords_r: 1342
- coords_t: &425f3333
- coords_b: &4225999a
+ coords_l: 1340
+ coords_r: 1340
+ coords_t: 61.4
+ coords_b: 35.4
  area_l: 1
  area_r: 0
  area_t: 0
@@ -2207,10 +2207,10 @@ ui::text_common : _nameless.3d7.4ef8 {
  value: "58 min|@@clr_white@@"
  look_template: txt.nm80.time_break
  text: ""
- coords_l: 1342
+ coords_l: 1340
  coords_r: 1416.6
- coords_t: &425f3333
- coords_b: &4225999a
+ coords_t: 61.4
+ coords_b: 35.4
  area_l: 1
  area_r: 0
  area_t: 0
