@@ -7,9 +7,14 @@ ui::text_template : txt.nm80.coach.face {
  height: 40
 }
 
+ui::text_template : txt.nm80.clock {
+ name: "Adviser clock"
+ text: "<align hstyle=center vstyle=center><font face=/font/small.font xscale=0.88 yscale=0.88><color value=@@clr_txt@@>%0</font></align>"
+}
+
 ui::text_template : txt.nm80.time_break {
  name: "Adviser time to mandatory break"
- text: "<align vstyle=center hstyle=right right=-4><img src=/material/ui/time_skip_icons/mandatory_break_s.mat color=%1 width=16.8 height=16.8><offset hshift=2><font face=/font/small.font><color value=%1>%0</font></align>"
+ text: "<align vstyle=center hstyle=right right=-4><img src=/material/ui/time_skip_icons/mandatory_break_s.mat color=%1 width=16.8 height=16.8><offset hshift=2><font face=/font/small.font><color value=%1><sub scale=0.88>%0</sub></font></align>"
  height: 26
 }
 

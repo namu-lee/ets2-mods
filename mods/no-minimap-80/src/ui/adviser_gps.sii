@@ -2020,7 +2020,7 @@ ui::linear_layout : _nameless._.current.status {
 
 ui::text_common : _nameless.178.f3a0 {
  value: "Tue 1:08 am"
- look_template: txt.small.center
+ look_template: txt.nm80.clock
  text: ""
  coords_l: &4496a000
  coords_r: 1301.6
