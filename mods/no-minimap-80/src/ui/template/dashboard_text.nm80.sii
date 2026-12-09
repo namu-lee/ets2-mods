@@ -16,5 +16,6 @@ ui::text_template : txt.nm80.time_break {
 ui::text_template : txt.nm80.arrival {
  name: "Adviser arrival time and distance"
  text: "<align hstyle=center vstyle=center><font face=/font/small.font xscale=0.88 yscale=0.88><color value=@@clr_txt@@>%0</font></align>"
+ height: 32
 }
 }

@@ -160,11 +160,11 @@ ui::group : _nameless._.autoparking {
  coords_l: &44962000
  coords_r: &44b22000
  coords_t: &441760de
- coords_b: &44122dab
+ coords_b: 560.5
  area_l: &44962000
  area_r: &44b22000
  area_t: &441760de
- area_b: &44122dab
+ area_b: 560.5
  id: 3000
  layer: 2
  tab: -1
@@ -179,7 +179,7 @@ ui::text_common : _nameless.2d8.b020 {
  coords_l: &44962000
  coords_r: &44b22000
  coords_t: &441760de
- coords_b: &44122dab
+ coords_b: 560.5
  area_l: 1
  area_r: 0
  area_t: 0
@@ -195,8 +195,8 @@ ui::text : _nameless.297.c890 {
  text: "<img src=/material/ui/adviser/autoparking_on.mat color=@@clr_txt@@ xscale=stretch yscale=stretch>"
  coords_l: &4496a000
  coords_r: &4498399a
- coords_t: &441660de
- coords_b: &44132dab
+ coords_t: 589.4
+ coords_b: 576.6
  area_l: 1
  area_r: 0
  area_t: 0
@@ -213,9 +213,9 @@ ui::text_common : _nameless.2d8.acc0 {
  look_template: txt.small.left
  text: ""
  coords_l: &4498b99a
- coords_r: &44b22000
+ coords_r: 1421
  coords_t: &441760de
- coords_b: &44122dab
+ coords_b: 560.5
  area_l: 1
  area_r: 0
  area_t: 0
@@ -1716,7 +1716,7 @@ ui::text_common : _nameless.67be.3c68 {
 
 ui::linear_layout : _nameless._.adviser.widget {
  sizing_mode: basic
- background_padding_bottom: -5
+ background_padding_bottom: 0
  background_padding_top: 0
  background_padding_right: 0
  background_padding_left: 0
@@ -1911,7 +1911,7 @@ ui::text_common : _nameless.239.6290 {
  text: ""
  coords_l: 1204
  coords_r: 1422
- coords_t: 33.6
+ coords_t: 47
  coords_b: &41700000
  area_l: 1
  area_r: 0
@@ -1926,7 +1926,7 @@ ui::text_common : _nameless.239.6290 {
 
 ui::text_common : _nameless.221.60a0 {
  value: 100
- look_template: txt.adv_navi_spd
+ look_template: null
  text: ""
  coords_l: &458c2800
  coords_r: &458cf4cd
@@ -1945,7 +1945,7 @@ ui::text_common : _nameless.221.60a0 {
 
 ui::text_common : _nameless.2b3.5be0 {
  value: "0||@@clr_white@@"
- look_template: txt.adv_speed
+ look_template: null
  text: ""
  coords_l: &458c0e66
  coords_r: &458d0e66
